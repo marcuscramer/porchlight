@@ -1,4 +1,4 @@
-# Relay survey, 2026-11-23
+# Relay survey, 2026-11-30
 
 The list stays as it is (v5): every relay in it passes, or none that fails has failed twice in a row yet.
 
@@ -6,15 +6,15 @@ The list stays as it is (v5): every relay in it passes, or none that fails has f
 
 | relay | software | uptime | delivered | heartbeat p50 / p95 | result |
 |---|---|---|---|---|---|
-| relay.chorus.community | nostr-rs-relay | 100% | 100% | 101 / 102 ms | pass |
-| relay.cyberguy.fyi | fastr | 100% | 100% | 87 / 96 ms | pass |
-| nostr-01.uid.ovh | nostr-relay | 100% | 100% | 89 / 91 ms | pass |
-| nostr.computingcache.com | magnitude-relay | 100% | 100% | 95 / 98 ms | pass |
-| nostrcity-club.fly.dev | nostr-rs-relay | 100% | 100% | 4 / 7 ms | pass |
+| relay.chorus.community | nostr-rs-relay | 100% | 100% | 127 / 131 ms | pass |
+| relay.cyberguy.fyi | fastr | 100% | 99.5% | 132 / 133 ms | pass |
+| nostr-01.uid.ovh | nostr-relay.git | 100% | 100% | 224 / 226 ms | pass |
+| nostr.computingcache.com | magnitude-relay | 100% | 100% | 82 / 84 ms | pass |
+| nostrcity-club.fly.dev | nostr-rs-relay | 100% | 100% | 56 / 61 ms | pass |
 
 ## This run
 
-- 400 candidates probed, 180 passed; 40 soaked for 3 h, 29 passed the gates.
+- 372 candidates probed, 268 passed; 40 soaked for 3 h, 37 passed the gates.
 - Gates: uptime ≥ 95%, accepted ≥ 99%, delivered ≥ 99%, keep-alive ≥ 98%, no rejected offer-sized events.
 - Measured from the runner's network, one vantage point; history so far: 8 run(s).
 
@@ -22,12 +22,12 @@ The list stays as it is (v5): every relay in it passes, or none that fails has f
 
 | relay | software | uptime | delivered | heartbeat p50 / p95 | result |
 |---|---|---|---|---|---|
-| nostr-rs-relay.dev.fedibtc.com | nostr-rs-relay | 100% | 100% | 4 / 5 ms | pass |
-| relay-can.zombi.cloudrodion.com | nostr-rs-relay | 100% | 100% | 15 / 17 ms | pass |
-| bridge.tagomago.me | nostr-rs-relay | 100% | 100% | 15 / 25 ms | pass |
-| relay.phostrich.com | nostr-rs-relay | 100% | 100% | 11 / 25 ms | pass |
-| relay.bowlafterbowl.com | nostr-rs-relay | 100% | 100% | 34 / 35 ms | pass |
-| relay-us.zombi.cloudrodion.com | nostr-rs-relay | 100% | 100% | 34 / 36 ms | pass |
-| relay.nostrian-conquest.com | nostr-rs-relay | 100% | 100% | 52 / 56 ms | pass |
-| nostr-relay.corb.net | nostr-rs-relay | 100% | 100% | 47 / 55 ms | pass |
+| relay.bowlafterbowl.com | nostr-rs-relay | 100% | 100% | 11 / 12 ms | pass |
+| relay-us.zombi.cloudrodion.com | nostr-rs-relay | 100% | 100% | 13 / 15 ms | pass |
+| nostr-relay.corb.net | nostr-rs-relay | 100% | 100% | 27 / 29 ms | pass |
+| nostr-relay.zimage.com | nostr-rs-relay | 100% | 100% | 30 / 31 ms | pass |
+| bbw-nostr.xyz | nostr-rs-relay | 100% | 100% | 33 / 35 ms | pass |
+| nostr.satoshisfrens.win | nostr-rs-relay | 100% | 100% | 29 / 33 ms | pass |
+| relay.plebeain.com | nak | 100% | 100% | 36 / 38 ms | pass |
+| relay.thewired.app | thewired-relay | 100% | 100% | 39 / 40 ms | pass |
 
