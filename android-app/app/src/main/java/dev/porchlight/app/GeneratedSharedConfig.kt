@@ -4,14 +4,14 @@ package dev.porchlight.app
 
 object GeneratedSharedConfig {
     /** Version of the relay list built in; a fetched list with a higher version replaces it. */
-    const val RELAYS_VERSION: Int = 5
+    const val RELAYS_VERSION: Int = 6
 
     val RELAYS: List<String> = listOf(
         "wss://relay.chorus.community",
-        "wss://relay.cyberguy.fyi",
-        "wss://nostr-01.uid.ovh",
         "wss://nostr.computingcache.com",
         "wss://nostrcity-club.fly.dev",
+        "wss://bucket.coracle.social",
+        "wss://nostrride.io",
     )
 
     val STUN_SERVERS: List<String> = listOf(
